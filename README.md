@@ -58,6 +58,8 @@ To deploy:
 6. Save the settings.
 7. Open the published website using the GitHub Pages URL.
 
+Live Website
+
 https://thabisosmafa.github.io/FUTURE_FS_01/
 
 GitHub Repository
